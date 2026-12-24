@@ -15,7 +15,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.3",
     "astro-icon": "^1.2.0",
-    "postmark": "^5.1.1",
+    "resend": "^6.51.2",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {

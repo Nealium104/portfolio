@@ -1,4 +1,4 @@
-const postmark = require("postmark");
+const { Resend } = require("resend");
 
 exports.handler = async (event, context) => {
   if (event.httpMethod !== "POST") {
@@ -8,14 +8,20 @@ exports.handler = async (event, context) => {
   const { name, email, message, subject } = JSON.parse(event.body);
 
   try {
-    const client = new postmark.ServerClient(process.env.POSTMARK_API_KEY);
+    const resend = new Resend(process.env.RSEND_KEY);
 
-    await client.sendEmail({
-      From: "nealpowers@neal-powers.com",
-      To: "nealpowers@neal-powers.com",
-      Subject: `${subject}`,
-      TextBody: `Name: ${name}\nEmail: ${email}\n\n${message}`,
+    const { error } = await resend.emails.send({
+      from: "nealpowers@neal-powers.com",
+      to: "nealpowers@neal-powers.com",
+      replyTo: email,
+      subject: `${subject}`,
+      text: `Name: ${name}\nEmail: ${email}\n\n${message}`,
     });
+
+    if (error) {
+      console.error(error);
+      return { statusCode: 500, body: "Internal Server Error" };
+    }
 
     return { statusCode: 200, body: "Message sent" };
   } catch (error) {
