@@ -10,16 +10,17 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/tailwind": "^5.0.0",
-    "@fontsource/fira-sans": "^5.0.12",
-    "astro": "^3.2.3",
-    "astro-icon": "^0.8.1",
-    "postmark": "^3.1.1",
-    "tailwindcss": "^3.3.3"
+    "@fontsource/fira-sans": "^5.3.1",
+    "@iconify-json/mdi": "^1.2.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.3",
+    "astro-icon": "^1.2.0",
+    "postmark": "^5.1.1",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@tailwindcss/typography": "^0.5.10",
-    "prettier-plugin-astro": "^0.12.0",
-    "typescript": "^5.2.2"
+    "@tailwindcss/typography": "^0.5.20",
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript": "^7.1.2"
   }
 }
