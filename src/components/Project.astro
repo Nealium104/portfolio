@@ -1,7 +1,7 @@
 ---
 import { Image } from "astro:assets";
 const {title, src, description, tools, github, link} = Astro.props
-import { Icon } from 'astro-icon'
+import { Icon } from 'astro-icon/components'
 ---
 
 <div class="border-2 border-gray-500 w-full h-46 flex flex-col p-4 text-sm bg-slate-700 shadow-2xl">
@@ -23,7 +23,7 @@ import { Icon } from 'astro-icon'
         <p class="inline">{`${tools}`}</p>
     </div>
     <div class="flex justify-evenly pt-4">
-        <a class="transition duration-120 hover:scale-125" href={github}><Icon class="w-8" pack="mdi" name="github" /></a>
-        <a class="transition duration-120 hover:scale-125" href={link}><Icon class="w-8" pack="mdi" name="open-in-new" /></a>
+        <a class="transition duration-120 hover:scale-125" href={github}><Icon class="w-8 h-8" name="mdi:github" /></a>
+        <a class="transition duration-120 hover:scale-125" href={link}><Icon class="w-8 h-8" name="mdi:open-in-new" /></a>
     </div>
 </div>

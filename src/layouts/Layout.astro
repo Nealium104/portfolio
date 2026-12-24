@@ -1,8 +1,9 @@
 ---
-import { ViewTransitions } from "astro:transitions";
+import { ClientRouter } from "astro:transitions";
 import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
-import '@fontsource/fira-sans'
+import '@fontsource/fira-sans';
+import "../styles/global.css";
 ---
 
 <html lang="en">
@@ -12,7 +13,7 @@ import '@fontsource/fira-sans'
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content="Neal Powers" />
 		<title>Neal Powers</title>
-		<ViewTransitions />
+		<ClientRouter />
 	</head>
     <body class="bg-gray-800 text-white/90 w-full mx-auto">
         <Nav />

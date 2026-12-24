@@ -1,13 +1,13 @@
 ---
-import { Icon } from "astro-icon";
+import { Icon } from "astro-icon/components";
 ---
 <div class="flex flex-col items-center">
     <nav class="fixed md:relative py-6 px-4 text-2xl w-full mx-8 bg-gray-600/50 z-20 text-white">
         <div>
             <div class="flex flex-col md:flex-row justify-between w-full">
                 <div class="flex items-center w-full">
-                    <button class="block md:hidden px-4" id="hamburger-button"><Icon class="text-white w-8" pack="mdi" name="menu"/></button>
-                    <a href="/" class="flex"><h2>Neal Powers</h2><Icon class="w-8 mx-2" pack="mdi" name="lightning-bolt"/></a>
+                    <button class="block md:hidden px-4" id="hamburger-button"><Icon class="text-white w-8 h-8" name="mdi:menu"/></button>
+                    <a href="/" class="flex"><h2>Neal Powers</h2><Icon class="w-8 h-8 mx-2" name="mdi:lightning-bolt"/></a>
                 </div>
         <!-- Desktop -->
                 <ul class="hidden md:flex">
@@ -30,19 +30,19 @@ import { Icon } from "astro-icon";
                 <ul class="absolute hidden flex flex-col gap-48 justify-center items-center bg-slate-900/90 w-full h-screen my-8" id="mobile-nav">
                     <li class="flex flex-col items-center">
                         <a class="px-4 transition duration-150 hover:text-primary hover:scale-125 flex flex-col items-center" href="/projects">
-                            <Icon class="text-white w-8" pack="mdi" name="folder"/>
+                            <Icon class="text-white w-8 h-8" name="mdi:folder"/>
                             <div>Projects</div>
                         </a>
                     </li>
                     <li class="flex flex-col items-center">
                         <a class="px-4 transition duration-150 hover:scale-125 flex flex-col items-center" href="/blog">
-                            <Icon class="text-white w-8" pack="mdi" name="notebook" />
+                            <Icon class="text-white w-8 h-8" name="mdi:notebook" />
                             <div>Blog</div>
                         </a>
                     </li>
                     <li class="flex flex-col items-center">
                         <a class="px-4 transition duration-150 hover:scale-125 flex flex-col items-center" href="/contact">
-                            <Icon class="text-white w-8" pack="mdi" name="account-voice" />
+                            <Icon class="text-white w-8 h-8" name="mdi:account-voice" />
                             <div>Contact</div>
                         </a>
                     </li>
