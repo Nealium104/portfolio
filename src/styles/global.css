@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Fira Sans", sans-serif;
+  --color-primary: #92A8D1;
+  --color-photo-background: #89994a;
+}
